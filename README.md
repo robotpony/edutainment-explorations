@@ -59,10 +59,12 @@ This repo contains POCs, not actual product code. The purpose of the concepts is
 Build order, most to least critical:
 
 1. [Learning and exploration system](learning-system/). Student environment, a sandboxed, safe environment. This is the one true unknown in the project (see Open questions), so it needs to be proven alone, with a single hand-built lesson, before anything else is built on top of it.
-2. [Authoring system](authoring-system/) (based on ~/projects/thwarter). Teachers and experts can author flexible learning paths. Depends on the learning and exploration system having a stable content format to author against.
-3. [Teacher system](teacher-system/). Teachers can follow student progress, help them along, and make other adjustments. Depends on the learning and exploration system producing real learner activity to track.
-4. [School system](school-system/). Visibility into a wider set of groups. A rollup over the teacher and learning systems; low technical risk, but only meaningful once they have real data.
-5. [Management system](management-system/). Visibility into the entire hosted system, for operational needs, including tenancy (see Tenancy). Independent of the other four and doesn't validate the product concept, so it can run in parallel with them or be deferred past the POC phase.
+2. [Packaging and delivery](packaging-and-delivery/). Proves the console can run with no dependencies, in a browser (like pico-8) and locally. Depends on the learning and exploration system existing in some form to package; validates the one Key goal that otherwise had no POC behind it.
+3. [Authoring system](authoring-system/) (based on ~/projects/thwarter). Teachers and experts can author flexible learning paths. Depends on the learning and exploration system having a stable content format to author against.
+4. [Teacher system](teacher-system/). Teachers can follow student progress, help them along, and make other adjustments. Depends on the learning and exploration system producing real learner activity to track.
+5. [School system](school-system/). Visibility into a wider set of groups. A rollup over the teacher and learning systems; low technical risk, but only meaningful once they have real data.
+6. [Management system](management-system/). Visibility into the entire hosted system, for operational needs, including tenancy (see Tenancy). Independent of the other four and doesn't validate the product concept, so it can run in parallel with them or be deferred past the POC phase.
+7. [Sharing and embedding](sharing-and-embedding/). Lets an educator's authored content be discovered, reused, or embedded by other educators, mirroring how pico-8 carts get shared on its BBS. Depends on the authoring system's content format being stable enough to export and reimport. Lowest priority: not required to validate the core teaching and safety concepts.
 
 ## Open questions
 
