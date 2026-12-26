@@ -69,4 +69,6 @@ Build order, most to least critical:
 ## Open questions
 
 - **Reward system**: what actually happens when a learner is rewarded for exploring (Imagination time)? A badge or point system, a narrative or capability unlock, or something else? And how does it relate to the continuous-proof philosophy (Key goals), is the reward part of the proof trail, or a separate layer on top?
+  - Decided 2026-12-25: a new capability in the console, recorded in the proof trail, so the reward is the evidence rather than a separate layer.
 - **Real or simulated shell**: still undecided which one gets built. It may not need to be decided for the learner though, whether the console is a real (if curated) shell or a faithful simulation could be left as something advanced learners investigate and prove for themselves, rather than a disclosed fact. The underlying engineering choice still has to be made either way; this only changes whether the answer is exposed in the product.
+  - Decided 2026-12-25: simulated, since it has to run in a browser with no dependencies and be safe for students. The first lesson keeps to a small set of commands.
